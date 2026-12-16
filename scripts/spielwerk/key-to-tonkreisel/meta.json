@@ -1,0 +1,13 @@
+{
+  "name": "Key to Tonkreisel",
+  "description": "Translates key changes to MIDI messages for the Tonkreisel app.",
+  "author": {
+    "name": "Jörg Garbers",
+    "github": "SolfaMode"
+  },
+  "tags": [
+    "generative",
+    "key"
+  ],
+  "license": "CC0-1.0"
+}

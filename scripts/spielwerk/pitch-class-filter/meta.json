@@ -1,0 +1,13 @@
+{
+  "name": "Pitch Class Filter",
+  "description": "Uses the current key to filter by pitch class.",
+  "author": {
+    "name": "Jörg Garbers",
+    "github": "SolfaMode"
+  },
+  "tags": [
+    "filter",
+    "key"
+  ],
+  "license": "CC0-1.0"
+}
